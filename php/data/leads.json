@@ -1,0 +1,72 @@
+[
+    {
+        "id": "l1",
+        "name": "Ramesh Gupta",
+        "phone": "9876543210",
+        "state": "Delhi",
+        "status": "assigned",
+        "createdAt": "2023-10-01T10:00:00Z",
+        "businessName": "Ramesh Traders",
+        "businessNature": "Retail",
+        "turnoverPlan": "Basic (1 Year) - < 12 Lakh",
+        "pincode": "110001",
+        "assignedTo": "u2",
+        "assignedBy": "u1"
+    },
+    {
+        "id": "l2",
+        "name": "Suresh Patil",
+        "phone": "9123456789",
+        "state": "Maharashtra",
+        "status": "assigned",
+        "createdAt": "2023-10-02T14:30:00Z",
+        "businessName": "Mumbai Spices",
+        "businessNature": "Manufacturer",
+        "turnoverPlan": "State - 12 Lakhs to 20 Crores",
+        "pincode": "400001",
+        "assignedTo": "u3",
+        "assignedBy": "u1"
+    },
+    {
+        "id": "l3",
+        "name": "Amit Roy",
+        "phone": "8899776655",
+        "state": "West Bengal",
+        "status": "converted",
+        "createdAt": "2023-09-15T09:00:00Z",
+        "businessName": "Kolkata Sweets",
+        "businessNature": "Restaurant",
+        "turnoverPlan": "Basic (5 Years) - < 12 Lakh",
+        "pincode": "700001",
+        "assignedTo": "u4",
+        "assignedBy": "u2"
+    },
+    {
+        "id": "l4",
+        "name": "Velu Naik",
+        "phone": "7766554433",
+        "state": "Tamil Nadu",
+        "status": "contacted",
+        "createdAt": "2023-10-05T11:20:00Z",
+        "businessName": "Chennai Bakes",
+        "businessNature": "Retail",
+        "turnoverPlan": "Basic (3 Years) - < 12 Lakh",
+        "pincode": "600001",
+        "assignedTo": "u3",
+        "assignedBy": "u2"
+    },
+    {
+        "id": "l5",
+        "name": "Harpreet Singh",
+        "phone": "9988776655",
+        "state": "Punjab",
+        "status": "new",
+        "createdAt": "2023-10-06T16:45:00Z",
+        "businessName": "Punjab Dairy",
+        "businessNature": "Dairy",
+        "turnoverPlan": "Central - > 20 Crores",
+        "pincode": "141001",
+        "assignedTo": "",
+        "assignedBy": ""
+    }
+]

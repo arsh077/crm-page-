@@ -1,0 +1,5 @@
+{
+  "name": "FSSAI Lead CRM",
+  "description": "A comprehensive admin panel for lead management, employee assignment, and data archiving. Supports Admin, Manager, and Employee roles.",
+  "requestFramePermissions": []
+}
